@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { api, clearToken, getToken } from '@/lib/api';
 import type { Task, User } from '@/lib/types';
 import TaskDialog from '@/components/TaskDialog';
+import ChatBox from '@/components/ChatBox';
 
 const STATUS_STYLES: Record<string, string> = {
   Todo: 'bg-gray-100 text-gray-700',
@@ -93,7 +94,6 @@ export default function DashboardPage() {
     return matchSearch && matchStatus;
   });
 
-  
   return (
     <div className="min-h-screen bg-gray-50">
       <header className="border-b border-gray-200 bg-white">
@@ -202,6 +202,7 @@ export default function DashboardPage() {
           onSaved={handleSaved}
         />
       )}
+      <ChatBox />
     </div>
   );
 }

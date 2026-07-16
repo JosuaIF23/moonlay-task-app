@@ -7,6 +7,7 @@ class Settings(BaseSettings):
     database_url: str
     secret_key: str
     access_token_expire_minutes: int = 60
+    gemini_api_key: str | None = None
 
 
 settings = Settings()

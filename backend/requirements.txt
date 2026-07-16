@@ -7,3 +7,4 @@ bcrypt
 pydantic-settings
 python-multipart
 python-dotenv
+google-genai
